@@ -12,7 +12,7 @@
     "@tailwindcss/typography": "^0.5.13",
     "axios": "^1.7.2",
     "core-js": "^3.8.3",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.1",
     "jwt-decode": "^4.0.0",
     "qr-scanner": "^1.4.2",
     "quagga": "^0.12.1",
